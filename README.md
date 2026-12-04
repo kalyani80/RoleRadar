@@ -1,12 +1,12 @@
 Role Radar – Fake Job & Internship Scam Detection
 
-OVERVIEW
+OVERVIEW:
 
 Role Radar is a Machine Learning-based project designed to detect fraudulent job and internship postings. It analyzes job descriptions and predicts whether an opportunity is Fraudulent or Legitimate.
 
 The project aims to help students and job seekers identify potentially misleading recruitment opportunities using machine learning techniques.
 
-FEATURES
+FEATURES:
 
 - Detects potentially fake job and internship postings.
 - Uses multiple Machine Learning classification models.
@@ -15,7 +15,7 @@ FEATURES
 - Provides an interactive user interface.
 - Displays prediction results in a simple and understandable format.
 
-TECHNOLOGIES USED
+TECHNOLOGIES USED:
 
 - Programming Language: Python
 - Machine Learning: Scikit-learn
@@ -24,7 +24,7 @@ TECHNOLOGIES USED
 - Web Application: Streamlit
 - Development Environment: Anaconda, Jupyter Notebook
 
-PROJECT STRUCTURE
+PROJECT STRUCTURE:
 
 ```text
 RoleRadar/
@@ -38,7 +38,7 @@ RoleRadar/
 └── README.md                 # Project documentation
 ```
 
-HOW IT WORKS
+HOW IT WORKS:
 
 1. The user enters a job or internship description.
 2. The application processes the input text.
@@ -46,7 +46,7 @@ HOW IT WORKS
 4. The model predicts whether the opportunity is fraudulent or legitimate.
 5. The prediction is displayed on the application interface.
 
-GETTING STARTED
+GETTING STARTED:
 
 1. Clone the repository
 
@@ -72,13 +72,13 @@ Install the Python libraries used by the project in your environment.
 streamlit run app.py
 ```
 
-PROJECT OBJECTIVE
+PROJECT OBJECTIVE:
 
 The main objective of Role Radar is to improve awareness of fraudulent recruitment activities and help students make informed decisions when applying for jobs and internships.
 
 It demonstrates the application of Machine Learning and text classification techniques to a real-world problem.
 
-DEVELOPED BY
+DEVELOPED BY:
 
 Kalyani Narendra Thokal
 
